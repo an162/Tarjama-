@@ -5,6 +5,8 @@ from human feedback. Translators compare outputs from several models, correct th
 **agentic pipeline** validates each correction, filters duplicates, stores it, and automatically
 prepares the next **QLoRA fine-tuning** round.
 
+**🤗 Fine-tuned model:** [lia39nf/tarjama-nllb-3.3b-lora](https://huggingface.co/lia39nf/tarjama-nllb-3.3b-lora)
+
 ## Results
 
 Nine multilingual models were benchmarked on a held-out set of **7,000 parallel pairs**. The best
@@ -58,9 +60,9 @@ Transformers and PEFT.
 
 NLLB-3.3B default configuration: LoRA **r = 32, α = 64**, dropout 0.05, on the attention (q, k, v, o) and
 feed-forward (wi, wo) projections; learning rate 3e-4, effective batch size 32 (4 × 8 gradient
-accumulation), 3 epochs. The adapter configuration is in
-[`adapters/nllb-3.3b-lora/`](adapters/nllb-3.3b-lora/). The adapter weights (108 MB) are too large
-for GitHub.
+accumulation), 3 epochs. The adapter weights are on Hugging Face:
+[lia39nf/tarjama-nllb-3.3b-lora](https://huggingface.co/lia39nf/tarjama-nllb-3.3b-lora)
+(usage example on the model page); the configuration is also in [`adapters/nllb-3.3b-lora/`](adapters/nllb-3.3b-lora/).
 
 ## Web interface
 
