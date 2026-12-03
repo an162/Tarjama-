@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Runtime data and model files
+storage/
+archive/
+offload_cache/
+models/
+LLMS/
+*.faiss
+*.safetensors
+*.bin
+*.pt
+master.jsonl
+finetune_dataset.jsonl
+monitor_state.json
+
+# Frontend
+node_modules/
+dist/
+
+# Secrets
+.env
+.env.*

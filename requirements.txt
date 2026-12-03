@@ -1,0 +1,15 @@
+torch
+transformers
+peft
+datasets
+evaluate
+sacrebleu
+sentence-transformers
+faiss-cpu
+numpy
+langdetect
+jsonschema
+safetensors
+huggingface_hub
+flask
+flask-cors
